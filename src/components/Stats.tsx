@@ -1,12 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
-import { Users, Martini, MapPin } from 'lucide-react';
+import { Users, Martini, MapPin, Award } from 'lucide-react';
 import { FadeIn } from './FadeIn';
 
 /**
  * Credibility stats band — icon, count-up number, label.
- * These are the real figures (confirmed in cd4cdbf); they aren't placeholders.
+ * Events/bartenders/cities are the real figures (confirmed in cd4cdbf); they
+ * aren't placeholders. "Years of Experience" is derived from the 2014 founding
+ * (update the value if the founding year or current year framing changes).
  */
 const stats = [
+  { icon: Award,   value: 12,  suffix: '+', label: 'Years of Experience' },
   { icon: Users,   value: 150, suffix: '+', label: 'Events Served' },
   { icon: Martini, value: 25,  suffix: '+', label: 'Expert Bartenders' },
   { icon: MapPin,  value: 3,   suffix: '',  label: 'Cities Served' },
@@ -76,7 +79,7 @@ export default function Stats() {
           </h2>
         </FadeIn>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-12 sm:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 sm:gap-8">
           {stats.map((s) => (
             <StatItem key={s.label} {...s} />
           ))}

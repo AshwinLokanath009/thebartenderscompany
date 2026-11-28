@@ -20,15 +20,15 @@ const services = [
   'Wedding Bartending',
   'Corporate Events',
   'Birthday Parties',
-  'Cocktail Catering',
-  'Mobile Bar Hire',
+  'Cocktail Parties',
+  'House Parties',
   'Festival Bar',
 ];
 
 const contactLinks = [
   { label: 'Chat on WhatsApp', icon: <MessageCircle className="w-4 h-4" />, href: 'https://wa.me/919148624249', action: 'whatsapp_click', external: true },
   { label: 'Call The Bartenders Company', icon: <Phone className="w-4 h-4" />, href: 'tel:+919148624249', action: 'phone_click', external: false },
-  { label: 'Follow on Instagram', icon: <Instagram className="w-4 h-4" />, href: 'https://www.instagram.com/the_bartenderscompany', action: 'instagram_click', external: true },
+  { label: 'Follow on Instagram', icon: <Instagram className="w-4 h-4" />, href: 'https://www.instagram.com/thebartenders.company', action: 'instagram_click', external: true },
 ];
 
 export default function Footer() {

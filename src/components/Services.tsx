@@ -1,4 +1,4 @@
-import { GlassWater, Music, Building2, Cake, Car, Star } from 'lucide-react';
+import { GlassWater, Music, Building2, Cake, Home, Star } from 'lucide-react';
 import { FadeIn } from './FadeIn';
 
 const services = [
@@ -19,13 +19,13 @@ const services = [
   },
   {
     icon: <Star className="w-7 h-7" />,
-    title: 'Cocktail Catering',
+    title: 'Cocktail Parties',
     desc: 'Bespoke cocktail menus crafted with premium spirits and fresh ingredients for any occasion.',
   },
   {
-    icon: <Car className="w-7 h-7" />,
-    title: 'Mobile Bar',
-    desc: 'Fully equipped mobile bars brought directly to your venue — no setup headaches, only great drinks.',
+    icon: <Home className="w-7 h-7" />,
+    title: 'House Parties',
+    desc: 'A full bar brought right to your home — professional bartenders, glassware and setup for an effortless get-together.',
   },
   {
     icon: <Music className="w-7 h-7" />,

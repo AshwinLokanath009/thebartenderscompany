@@ -1,13 +1,13 @@
-import { Phone, Mail, MessageCircle, Instagram, MapPin, ArrowRight } from 'lucide-react';
+import { Phone, Mail, MessageCircle, Instagram, MapPin } from 'lucide-react';
 import { FadeIn } from './FadeIn';
 import { trackLead } from '../lib/analytics';
-import contactBg from '../assets/images/ruben-mavarez-YA8NUxf8Wmk-unsplash.webp';
+import contactBg from '../assets/images/michael-odelberth-6xyLifyRV70-unsplash.webp';
 
 export default function Contact() {
   return (
     <section className="section-padding bg-lemon-500 relative overflow-hidden">
       {/* Photo texture, multiplied into the lemon so it tints rather than greys
-          out. Kept faint and blurred — at full detail the bottles read as
+          out. Kept faint and blurred — at full detail the photo reads as
           stains on the yellow rather than texture. */}
       <div
         className="absolute inset-0 pointer-events-none mix-blend-multiply"
@@ -44,8 +44,8 @@ export default function Contact() {
               onClick={() => trackLead({ action: 'phone_click', label: '+91 91486 24249', location: 'contact_cta' })}
               className="w-full sm:w-auto flex items-center justify-center gap-2.5 px-8 py-4 rounded-full font-semibold text-base text-lemon-500 bg-charcoal-950 shadow-xl shadow-charcoal-950/20 hover:bg-charcoal-900 transition-colors duration-200"
             >
-              Book Now
-              <ArrowRight className="w-4 h-4" />
+              <Phone className="w-4 h-4" />
+              Call Now
             </a>
 
             <a
@@ -100,10 +100,10 @@ export default function Contact() {
             <div className="hidden sm:block w-px h-10 bg-charcoal-950/20" />
 
             <a
-              href="https://www.instagram.com/the_bartenderscompany"
+              href="https://www.instagram.com/thebartenders.company"
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackLead({ action: 'instagram_click', label: '@the_bartenderscompany', location: 'contact_details' })}
+              onClick={() => trackLead({ action: 'instagram_click', label: '@thebartenders.company', location: 'contact_details' })}
               className="flex items-center gap-3 group"
             >
               <div className="w-10 h-10 rounded-full bg-charcoal-950 flex items-center justify-center text-lemon-500 group-hover:bg-charcoal-900 transition-all duration-200">
@@ -111,7 +111,7 @@ export default function Contact() {
               </div>
               <div className="text-left">
                 <div className="text-xs text-charcoal-950/60 uppercase tracking-wider">Follow Us</div>
-                <div className="text-charcoal-950 font-medium group-hover:underline">@the_bartenderscompany</div>
+                <div className="text-charcoal-950 font-medium group-hover:underline">@thebartenders.company</div>
               </div>
             </a>
           </div>

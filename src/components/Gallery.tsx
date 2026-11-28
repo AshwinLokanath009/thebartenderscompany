@@ -1,13 +1,13 @@
 import { useState, useEffect, useMemo } from 'react';
 import { X, ZoomIn } from 'lucide-react';
 import { FadeIn } from './FadeIn';
-import eventImg from '../assets/images/long-truong-Y5PXVs1LpY4-unsplash.webp';
+import mocktailFlower from '../assets/images/MocktailFlower_img.jpg';
 import bartenderJiggerCocktail from '../assets/images/bartender-jigger-cocktail.webp';
 import doubleStrainedCoupeCocktail from '../assets/images/double-strained-coupe-cocktail.webp';
-import mangoGarnishedCocktail from '../assets/images/mango-garnished-cocktail.webp';
+import cazcanesHighball from '../assets/images/Cazcanes_img.jpg';
 import ginTonicCitrusGarnish from '../assets/images/gin-tonic-citrus-garnish.webp';
 import gardenArchedBar from '../assets/images/garden-arched-bar-floral.jpg';
-import velvetLoungeBar from '../assets/images/velvet-lounge-bar-gold-shelving.jpg';
+import redLemonCocktail from '../assets/images/RedLemon_img.jpg';
 import discoBallRoundBar from '../assets/images/disco-ball-round-bar-florals.jpg';
 import coralTentedBar from '../assets/images/coral-tented-bar-lanterns.jpg';
 import blueMarqueeBar from '../assets/images/blue-marquee-arched-bar.jpg';
@@ -40,10 +40,10 @@ const images = [
     h: 1102,
   },
   {
-    src: mangoGarnishedCocktail,
-    alt: 'Seasonal mango-garnished cocktail prepared for a private celebration',
+    src: cazcanesHighball,
+    alt: 'Cazcanes Blanco tequila paloma highball with grapefruit and a chilli-salt rim at a private event bar',
     w: 736,
-    h: 1308,
+    h: 1104,
   },
   {
     src: 'https://images.pexels.com/photos/3323682/pexels-photo-3323682.jpeg?auto=compress&cs=tinysrgb&w=600&q=85',
@@ -64,10 +64,10 @@ const images = [
     h: 1519,
   },
   {
-    src: velvetLoungeBar,
-    alt: 'Moody lounge bar with velvet drapes, gold shelving and candlelit florals',
-    w: 1125,
-    h: 1379,
+    src: redLemonCocktail,
+    alt: 'Ruby-red salt-rimmed cocktail with a citrus wheel and rosemary sprig, shot from above',
+    w: 736,
+    h: 1288,
   },
   {
     src: discoBallRoundBar,
@@ -82,10 +82,10 @@ const images = [
     h: 1264,
   },
   {
-    src: eventImg,
-    alt: 'Guests enjoying the bar at a live event in Bengaluru',
-    w: 1100,
-    h: 733,
+    src: mocktailFlower,
+    alt: 'Citrus mocktail garnished with an edible flower and dehydrated grapefruit at a Bengaluru event',
+    w: 736,
+    h: 1132,
   },
   {
     src: blueMarqueeBar,
