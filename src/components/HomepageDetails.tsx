@@ -118,7 +118,7 @@ export default function HomepageDetails() {
             </ul>
             <p className="mt-8 text-charcoal-600 leading-relaxed max-w-2xl mx-auto">
               Don&apos;t see your area? We cover all of Bangalore and selected locations across Karnataka &mdash;{' '}
-              <a href="#contact" className="font-semibold text-charcoal-950 underline decoration-lemon-500 decoration-2 underline-offset-2 hover:text-lemon-600">
+              <a href="#contact" className="whitespace-nowrap font-semibold text-charcoal-950 underline decoration-lemon-500 decoration-2 underline-offset-2 hover:text-lemon-600">
                 ask us about availability
               </a>.
             </p>
