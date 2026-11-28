@@ -81,9 +81,9 @@ const reviews: Review[] = [
   },
   {
     quote:
-      "We hired them for our corporate event in Bengaluru, and the experience exceeded expectations. The team arrived on time, set up everything quickly, and served with great professionalism.",
+      "We hired them for our corporate event in Bangalore, and the experience exceeded expectations. The team arrived on time, set up everything quickly, and served with great professionalism.",
     name: 'Rakshith',
-    role: 'Corporate event, Bengaluru',
+    role: 'Corporate event, Bangalore',
     date: 'Apr 2026',
     rating: 5,
     photo: rakshithPhoto,

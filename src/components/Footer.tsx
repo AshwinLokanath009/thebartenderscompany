@@ -47,7 +47,7 @@ export default function Footer() {
             </p>
             <p className="text-charcoal-500 text-sm mb-6">
               Founded &amp; run by <span className="text-charcoal-300 font-medium">Ashwin Lokanath</span>
-              <span className="block text-charcoal-600 text-xs mt-0.5">Bengaluru · Since 2024</span>
+              <span className="block text-charcoal-600 text-xs mt-0.5">Bangalore · Since 2014</span>
             </p>
             <div className="flex items-center gap-3">
               {contactLinks.map((link) => (
@@ -120,7 +120,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-lemon-500 mt-0.5 flex-shrink-0" />
-                <span className="text-charcoal-500 text-sm">Bengaluru, India &amp; surrounding areas</span>
+                <span className="text-charcoal-500 text-sm">Bangalore, India &amp; surrounding areas</span>
               </li>
             </ul>
           </div>

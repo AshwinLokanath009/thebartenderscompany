@@ -23,13 +23,13 @@ import emeraldArchedBar from '../assets/images/emerald-arched-bar-candlelit.jpg'
 const images = [
   {
     src: bartenderJiggerCocktail,
-    alt: 'Professional bartender measuring a cocktail with a jigger at a Bengaluru event bar',
+    alt: 'Professional bartender measuring a cocktail with a jigger at a Bangalore event bar',
     w: 736,
     h: 1104,
   },
   {
     src: doubleStrainedCoupeCocktail,
-    alt: 'Bartender double-straining a cocktail into a chilled coupe glass at a Bengaluru event',
+    alt: 'Bartender double-straining a cocktail into a chilled coupe glass at a Bangalore event',
     w: 736,
     h: 1104,
   },
@@ -47,13 +47,13 @@ const images = [
   },
   {
     src: 'https://images.pexels.com/photos/3323682/pexels-photo-3323682.jpeg?auto=compress&cs=tinysrgb&w=600&q=85',
-    alt: 'Signature cocktails garnished with citrus and rosemary at a Bengaluru party bar',
+    alt: 'Signature cocktails garnished with citrus and rosemary at a Bangalore party bar',
     w: 600,
     h: 900,
   },
   {
     src: 'https://images.pexels.com/photos/2795026/pexels-photo-2795026.jpeg?auto=compress&cs=tinysrgb&w=600&q=85',
-    alt: 'Vibrant craft cocktail on a moody bar top at a private event in Bengaluru',
+    alt: 'Vibrant craft cocktail on a moody bar top at a private event in Bangalore',
     w: 600,
     h: 900,
   },
@@ -83,7 +83,7 @@ const images = [
   },
   {
     src: mocktailFlower,
-    alt: 'Citrus mocktail garnished with an edible flower and dehydrated grapefruit at a Bengaluru event',
+    alt: 'Citrus mocktail garnished with an edible flower and dehydrated grapefruit at a Bangalore event',
     w: 736,
     h: 1132,
   },

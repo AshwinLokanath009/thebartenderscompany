@@ -4,7 +4,7 @@ import { trackLead } from '../lib/analytics';
 import heroBg from '../assets/images/michael-odelberth-6xyLifyRV70-unsplash.webp';
 
 const facts = [
-  'Bengaluru, India',
+  'Bangalore, India',
   'Private & corporate events',
   'Fully trained staff',
 ];
@@ -39,7 +39,7 @@ export default function Hero() {
           <div className="hero-enter hero-enter-1 flex items-center gap-3 mb-7">
             <span className="w-8 h-px bg-lemon-500" />
             <span className="text-[11px] sm:text-xs tracking-[0.25em] uppercase text-lemon-400 font-medium">
-              Private Bar Hire · Est. 2024
+              Private Bar Hire · Est. 2014
             </span>
           </div>
 
@@ -49,7 +49,7 @@ export default function Hero() {
             <br />
             for your{' '}
             <span className="relative inline-block">
-              Bengaluru
+              Bangalore
               <svg
                 className="absolute -bottom-2 left-0 w-full"
                 viewBox="0 0 200 12"
@@ -70,7 +70,7 @@ export default function Hero() {
 
           {/* Subline — written like a person, not a brochure */}
           <p className="hero-enter hero-enter-3 mt-7 text-charcoal-300 text-base sm:text-lg leading-relaxed max-w-lg">
-            The Bartenders Company provides professional bartenders, mobile bar setups and custom cocktail menus for weddings, corporate events and private parties across Bengaluru.
+            The Bartenders Company provides professional bartenders, mobile bar setups and custom cocktail menus for weddings, corporate events and private parties across Bangalore.
           </p>
 
           {/* Actions */}

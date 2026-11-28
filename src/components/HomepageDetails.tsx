@@ -25,9 +25,9 @@ export default function HomepageDetails() {
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 items-start">
           <FadeIn>
             <span className="inline-block text-xs font-semibold tracking-widest uppercase text-lemon-400 mb-4">Why Choose Us</span>
-            <h2 className="font-serif text-4xl sm:text-5xl font-bold leading-tight">Reliable bartending services for memorable Bengaluru events</h2>
+            <h2 className="font-serif text-4xl sm:text-5xl font-bold leading-tight">Reliable bartending services for memorable Bangalore events</h2>
             <p className="mt-6 text-charcoal-300 text-lg leading-relaxed max-w-xl">
-              The Bartenders Company brings trained people, thoughtful menus and a polished bar experience to celebrations across Bengaluru. We make hosting easier, whether you are planning a wedding, a corporate gathering or a private party.
+              The Bartenders Company brings trained people, thoughtful menus and a polished bar experience to celebrations across Bangalore. We make hosting easier, whether you are planning a wedding, a corporate gathering or a private party.
             </p>
           </FadeIn>
           <FadeIn delay={0.12} className="grid sm:grid-cols-2 gap-5">
@@ -71,7 +71,7 @@ export default function HomepageDetails() {
           <FadeIn>
             <span className="inline-block text-xs font-semibold tracking-widest uppercase text-charcoal-500 mb-4">Event Types</span>
             <h2 className="font-serif text-4xl sm:text-5xl font-bold text-charcoal-950">Bartenders for every kind of celebration</h2>
-            <p className="mt-5 text-charcoal-600 text-lg leading-relaxed">Our Bengaluru bartending team adapts the service, menu and setup to fit your event—not the other way around.</p>
+            <p className="mt-5 text-charcoal-600 text-lg leading-relaxed">Our Bangalore bartending team adapts the service, menu and setup to fit your event—not the other way around.</p>
             <ul className="mt-8 grid sm:grid-cols-2 gap-3">
               {eventTypes.map((event) => <li key={event} className="flex gap-3 items-center text-charcoal-800"><GlassWater className="w-4 h-4 text-lemon-600" aria-hidden="true" />{event}</li>)}
             </ul>
@@ -91,8 +91,8 @@ export default function HomepageDetails() {
           <FadeIn>
             <MapPin className="w-8 h-8 text-lemon-600 mx-auto mb-5" aria-hidden="true" />
             <span className="inline-block text-xs font-semibold tracking-widest uppercase text-charcoal-500 mb-4">Service Areas</span>
-            <h2 className="font-serif text-4xl sm:text-5xl font-bold text-charcoal-950">Serving Bengaluru, Bangalore and celebrations across Karnataka</h2>
-            <p className="mt-6 text-charcoal-600 text-lg leading-relaxed">We serve homes, venues, offices and event spaces across Bengaluru, including Whitefield, Indiranagar, Koramangala, HSR Layout, Electronic City and surrounding areas. Planning an event elsewhere in Karnataka? Ask us about availability.</p>
+            <h2 className="font-serif text-4xl sm:text-5xl font-bold text-charcoal-950">Serving Bangalore and celebrations across Karnataka</h2>
+            <p className="mt-6 text-charcoal-600 text-lg leading-relaxed">We serve homes, venues, offices and event spaces across Bangalore, including Whitefield, Indiranagar, Koramangala, HSR Layout, Electronic City and surrounding areas. Planning an event elsewhere in Karnataka? Ask us about availability.</p>
           </FadeIn>
         </div>
       </section>

@@ -4,15 +4,15 @@ import { FadeIn } from './FadeIn';
 
 /**
  * Credibility stats band — icon, count-up number, label.
- * Events/bartenders/cities are the real figures (confirmed in cd4cdbf); they
- * aren't placeholders. "Years of Experience" is derived from the 2014 founding
- * (update the value if the founding year or current year framing changes).
+ * Event/bartender/city counts are the owner-provided figures; "Years of
+ * Experience" is derived from the 2014 founding (update the value if the
+ * founding year or current-year framing changes).
  */
 const stats = [
   { icon: Award,   value: 12,  suffix: '+', label: 'Years of Experience' },
-  { icon: Users,   value: 150, suffix: '+', label: 'Events Served' },
-  { icon: Martini, value: 25,  suffix: '+', label: 'Expert Bartenders' },
-  { icon: MapPin,  value: 3,   suffix: '',  label: 'Cities Served' },
+  { icon: Users,   value: 210, suffix: '+', label: 'Events Served' },
+  { icon: Martini, value: 45,  suffix: '',  label: 'Expert Bartenders' },
+  { icon: MapPin,  value: 5,   suffix: '',  label: 'Cities Served' },
 ];
 
 function useCountUp(target: number, active: boolean, duration = 1400) {

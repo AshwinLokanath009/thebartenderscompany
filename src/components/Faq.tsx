@@ -1,7 +1,7 @@
 import { FadeIn } from './FadeIn';
 
 const faqs = [
-  ['What areas do you serve?', 'We provide bartending and mobile bar services across Bengaluru, Bangalore and selected locations in Karnataka. Share your venue when you enquire so we can confirm availability.'],
+  ['What areas do you serve?', 'We provide bartending and mobile bar services across Bangalore and selected locations in Karnataka. Share your venue when you enquire so we can confirm availability.'],
   ['What types of events do you cater for?', 'We cater for weddings, receptions, corporate events, birthdays, house parties, engagements, anniversaries, festivals and private celebrations.'],
   ['How far in advance should I book a bartender?', 'For the best availability, contact us as soon as your date and venue are known. We also try to help with short-notice events when our team is available.'],
   ['Can you create a custom cocktail menu?', 'Yes. We can help create a cocktail and mocktail menu that suits your guests, event style and preferences.'],
@@ -25,7 +25,7 @@ export default function Faq() {
         <FadeIn className="text-center mb-12">
           <span className="inline-block text-xs font-semibold tracking-widest uppercase text-charcoal-500 mb-4">Booking Questions</span>
           <h2 className="font-serif text-4xl sm:text-5xl font-bold text-charcoal-950">Bartending service FAQs</h2>
-          <p className="mt-5 text-charcoal-600 text-lg">Quick answers for planning a bar service in Bengaluru.</p>
+          <p className="mt-5 text-charcoal-600 text-lg">Quick answers for planning a bar service in Bangalore.</p>
         </FadeIn>
         <div className="space-y-3">
           {faqs.map(([question, answer]) => (

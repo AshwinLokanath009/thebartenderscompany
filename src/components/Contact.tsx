@@ -117,19 +117,19 @@ export default function Contact() {
           </div>
         </FadeIn>
 
-        {/* Location map — reinforces local relevance for "near me" / Bengaluru
+        {/* Location map — reinforces local relevance for "near me" / Bangalore
             searches and lets guests find the base. Lazy-loaded so it never
             blocks first paint. */}
         <FadeIn delay={0.35}>
           <div className="mt-14 max-w-3xl mx-auto">
             <div className="flex items-center justify-center gap-2 mb-4 text-charcoal-950/70 text-sm">
               <MapPin className="w-4 h-4 text-charcoal-950" />
-              <span>Bengaluru, Karnataka · Serving events across the city</span>
+              <span>Bangalore, Karnataka · Serving events across the city</span>
             </div>
             <div className="rounded-2xl overflow-hidden border border-charcoal-950/10 shadow-sm">
               <iframe
-                title="The Bartenders Company location in Bengaluru"
-                src="https://www.google.com/maps?q=The+Bartenders+Company,+Mariyappana+Palya,+Jnana+Ganga+Nagar,+Bengaluru,+Karnataka+560056&output=embed"
+                title="The Bartenders Company location in Bangalore"
+                src="https://www.google.com/maps?q=The+Bartenders+Company,+Mariyappana+Palya,+Jnana+Ganga+Nagar,+Bangalore,+Karnataka+560056&output=embed"
                 width="100%"
                 height="320"
                 loading="lazy"
