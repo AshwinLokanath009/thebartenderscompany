@@ -4,6 +4,7 @@ import shyamSundarPhoto from '../assets/images/REVIEW - SHYAM SUNDAR.jpeg';
 import abhiramiPhoto from '../assets/images/REVIEW - ABHIRAMI S.jpg';
 import rakshithPhoto from '../assets/images/RIVIEW - RAKSHITH.jpeg';
 import riyaShettyPhoto from '../assets/images/REVIEW - RIYA SHETTY.jpg';
+import pummpyChottuPhoto from '../assets/images/PummpyChottu_img.jpeg';
 
 type Review = {
   /** The client's own words, as close to verbatim as you have them. */
@@ -58,6 +59,13 @@ type Review = {
  * BIS IS 19000:2022, with the liability sitting on the business owner.
  */
 const reviews: Review[] = [
+  {
+    quote:
+      'Honestly, had a really good experience with The Bartenders Company! Ashwin was super helpful throughout and made sure everything was sorted without any hassle. The bar setup looked great, the drinks were really good, and the bartenders were friendly with everyone. Even a few of our guests asked about them! Overall, it was a lovely addition to the event. Thanks to Ashwin and the entire team!',
+    name: 'Yamini R',
+    rating: 5,
+    photo: pummpyChottuPhoto,
+  },
   {
     quote:
       'Booked The Bartenders Company for my sister\'s engagement, and they did an amazing job. The bartenders were very professional, friendly with the guests, and made some really good cocktails. Highly recommended for weddings and family events.',
