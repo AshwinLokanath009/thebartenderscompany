@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import ErrorBoundary from './components/ErrorBoundary';
 
 // The hero is the only content needed for the first paint. Loading the sections
 // below it on demand keeps their images, lightbox, and animation code out of the
@@ -35,7 +36,11 @@ function DeferredSection({ id, minHeight, children }: { id?: string; minHeight: 
 
   return (
     <div id={id} ref={ref} style={!ready ? { minHeight } : undefined}>
-      {ready ? <Suspense fallback={null}>{children}</Suspense> : null}
+      {ready ? (
+        <ErrorBoundary>
+          <Suspense fallback={null}>{children}</Suspense>
+        </ErrorBoundary>
+      ) : null}
     </div>
   );
 }

@@ -22,7 +22,10 @@ export default function Hero() {
           alt=""
           width={1279}
           height={1600}
-          fetchPriority="high"
+          // Lowercase DOM attribute: React 18.3 warns on the camelCase
+          // `fetchPriority` prop even though it forwards it. This LCP hint
+          // tells the browser to fetch the hero photo before other images.
+          {...({ fetchpriority: 'high' } as Record<string, string>)}
           decoding="async"
           className="absolute inset-0 w-full h-full object-cover animate-kenburns"
           style={{ objectPosition: '65% center' }}
