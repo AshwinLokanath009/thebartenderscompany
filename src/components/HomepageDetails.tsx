@@ -18,6 +18,17 @@ const included = [
 
 const eventTypes = ['Weddings & receptions', 'Corporate events', 'Birthdays & house parties', 'Engagements & anniversaries', 'Festivals & concerts', 'Private celebrations'];
 
+// Major Bangalore localities we serve. Shown as a readable chip list and mirrored
+// in the LocalBusiness `areaServed` schema so visible content and markup match.
+const serviceAreas = [
+  'Indiranagar', 'Koramangala', 'Whitefield', 'HSR Layout', 'Electronic City',
+  'Jayanagar', 'JP Nagar', 'BTM Layout', 'Marathahalli', 'Sarjapur Road',
+  'Bannerghatta Road', 'Hebbal', 'Yelahanka', 'Malleshwaram', 'Rajajinagar',
+  'Basavanagudi', 'Banashankari', 'Bellandur', 'Ulsoor', 'MG Road',
+  'Frazer Town', 'RT Nagar', 'Kalyan Nagar', 'Hennur', 'Nagarbhavi',
+  'Rajarajeshwari Nagar', 'Kengeri', 'Yeshwanthpur', 'Domlur', 'Vijayanagar',
+];
+
 export default function HomepageDetails() {
   return (
     <>
@@ -87,12 +98,30 @@ export default function HomepageDetails() {
       </section>
 
       <section id="service-areas" className="section-padding bg-white">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className="max-w-5xl mx-auto text-center">
           <FadeIn>
             <MapPin className="w-8 h-8 text-lemon-600 mx-auto mb-5" aria-hidden="true" />
             <span className="inline-block text-xs font-semibold tracking-widest uppercase text-charcoal-500 mb-4">Service Areas</span>
-            <h2 className="font-serif text-4xl sm:text-5xl font-bold text-charcoal-950">Serving Bangalore and celebrations across Karnataka</h2>
-            <p className="mt-6 text-charcoal-600 text-lg leading-relaxed">We serve homes, venues, offices and event spaces across Bangalore, including Whitefield, Indiranagar, Koramangala, HSR Layout, Electronic City and surrounding areas. Planning an event elsewhere in Karnataka? Ask us about availability.</p>
+            <h2 className="font-serif text-4xl sm:text-5xl font-bold text-charcoal-950">Bartenders across Bangalore, wherever your event is</h2>
+            <p className="mt-6 text-charcoal-600 text-lg leading-relaxed max-w-2xl mx-auto">We bring professional bartenders and mobile bar setups to homes, venues, offices and event spaces right across Bangalore &mdash; so there is always a bartending team near you. Here are some of the areas we regularly serve:</p>
+          </FadeIn>
+          <FadeIn delay={0.1}>
+            <ul className="mt-10 flex flex-wrap justify-center gap-2.5">
+              {serviceAreas.map((area) => (
+                <li
+                  key={area}
+                  className="rounded-full border border-charcoal-950/10 bg-cream-50 px-4 py-2 text-sm font-medium text-charcoal-700"
+                >
+                  {area}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-8 text-charcoal-600 leading-relaxed max-w-2xl mx-auto">
+              Do not see your area? We cover all of Bangalore and selected locations across Karnataka &mdash;{' '}
+              <a href="#contact" className="font-semibold text-charcoal-950 underline decoration-lemon-500 decoration-2 underline-offset-2 hover:text-lemon-600">
+                ask us about availability
+              </a>.
+            </p>
           </FadeIn>
         </div>
       </section>
